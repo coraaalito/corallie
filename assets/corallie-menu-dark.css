@@ -38,6 +38,7 @@ body{background:var(--paper);color:var(--ink)}
 .footer{color:#b6aab9}
 .footer-heart b{color:#f293c9}
 .footer-socials a{color:#d0c5ff}.footer-socials a:hover{color:#ffbac5}
+.visit-copy>p:not(.eyebrow){color:#b6aab9}.visit-copy h2{color:#f8f0f7}.visit-copy h2 span{color:#d0c5ff}.visit-contact small{color:#b6aab9}.visit-contact a{color:#f8f0f7}.visit-icon{background:#4b334d;color:#ffbac5}.map-link{color:#d0c5ff;border-color:#d0c5ff66}.map-link span{color:#ffbac5}.map-frame{box-shadow:0 12px 32px #0e0a144d}
 .theme-switch{border-color:#51475a;color:#f8f0f7}
 .theme-switch:hover{background:#30263b}
 .theme-switch span{color:#deef4f}
