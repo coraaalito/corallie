@@ -1,5 +1,6 @@
 :root{--ink:#f8f0f7;--paper:#19151f;--cream:#241d2b;--line:#3b3242;--muted:#bcb0c0}
 body{background:var(--paper);color:var(--ink)}
+.preview-banner{background:#342943;color:#e2d7f2}
 .topbar,.footer{background:#1e1925;border-color:#39303e}
 .hero{background:#241d2b}
 .hero h1,.section-heading h2,.gallery-heading h2,.closing-card h2{color:var(--ink)}

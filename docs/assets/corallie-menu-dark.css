@@ -1,0 +1,44 @@
+:root{--ink:#f8f0f7;--paper:#19151f;--cream:#241d2b;--line:#3b3242;--muted:#bcb0c0}
+body{background:var(--paper);color:var(--ink)}
+.preview-banner{background:#342943;color:#e2d7f2}
+.topbar,.footer{background:#1e1925;border-color:#39303e}
+.hero{background:#241d2b}
+.hero h1,.section-heading h2,.gallery-heading h2,.closing-card h2{color:var(--ink)}
+.hero-text,.hero-footnote,.section-aside,.gallery-heading>p,.product-card p{color:#b6aab9}
+.hero-art{background:#524287;box-shadow:0 22px 65px #100b1a55}
+.hero-art:before{border-color:#ffffff33}
+.orbit{border-color:#ffffff45}
+.hero-label{background:#30283a;box-shadow:0 7px 25px #0e0a144d}
+.hero-label small{color:#c0b4c3}
+.label-icon{background:#4b334d;color:#ffb7d8}
+.hero-background-word{color:#ffffff08}
+.button-primary{background:#f293c9;color:#281c2b}
+.button-primary span{color:#593d76}
+.section-heading .eyebrow,.gallery-heading .eyebrow{color:#c4b5ff}
+.filter-btn{color:#c2b7c5}
+.filter-btn:hover{background:#30263b;color:#e4d7ff}
+.filter-btn.active{background:#927fe8;color:#17121e}
+.search-box{background:#241e2a;border-color:#49404c;color:#c6bac8}
+.search-box input{color:#f8f0f7}
+.search-box input::placeholder{color:#978a9a}
+.results-note,.demo-note,.gallery-note{color:#9c90a0}
+.product-card h3{color:#f8f0f7}
+.price{color:#d0c5ff}
+.no-results{color:#c2b7c5}
+.gallery-wall{background:#28212d}
+.gallery-wall:before{color:#54465b;opacity:.5}
+.gallery-wall:after{color:#433347;opacity:.7}
+.frame{background:#f9f1f6;box-shadow:0 10px 30px #0c09117a}
+.piece-caption{color:#c6b8c8}
+.closing-card{background:#deef4f;color:#322b35}
+.closing-card p,.closing-card h2,.closing-card>a{color:#322b35}
+.closing-card>a{border-color:#322b3566}
+.orb-pink{opacity:.75}.orb-lilac{opacity:.75}
+.footer{color:#b6aab9}
+.footer-heart b{color:#f293c9}
+.theme-switch{border-color:#51475a;color:#f8f0f7}
+.theme-switch:hover{background:#30263b}
+.theme-switch span{color:#deef4f}
+.gallery-nav{color:#d0c5ff}
+.gallery-nav:hover{color:#f5eafb}
+@media(max-width:600px){.theme-switch{font-size:10px;padding:8px 10px}.mascot-hero{width:66%;max-width:190px}}
