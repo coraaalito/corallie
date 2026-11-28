@@ -50,3 +50,4 @@ body{background:var(--paper);color:var(--ink)}
 @media(max-width:700px){.topbar .top-links{background:#241e2a;border-color:#51475a}.topbar .theme-switch{background:#241e2a}}
 .family-quote span{color:#f8f0f7}.family-quote cite{color:#b6aab9}
 .family-portrait{border-color:#30283a;box-shadow:0 7px 20px #0e0a144d}
+@media(max-width:600px){.theme-switch{font-size:11px;padding:8px 11px}}
