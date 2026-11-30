@@ -51,3 +51,5 @@ body{background:var(--paper);color:var(--ink)}
 .family-quote span{color:#f8f0f7}.family-quote cite{color:#b6aab9}
 .family-portrait{border-color:#30283a;box-shadow:0 7px 20px #0e0a144d}
 @media(max-width:600px){.theme-switch{font-size:11px;padding:8px 11px}}
+.daily-promo{background:linear-gradient(115deg,#302331,#2a2438)}.promo-day{color:#bcb0c0}.promo-card{background:#211b28;box-shadow:0 10px 30px #09060d55}.promo-label{background:#4b334d;color:#ffb7d8}.promo-card h3{color:#f8f0f7}.promo-card p{color:#b6aab9}.promo-bubble{border-color:#ffffff15;box-shadow:0 0 0 18px #ffffff08,0 0 0 37px #ffffff05}.footer{background:#1e1925;color:#ddd2df}.footer-brand p+p{color:#aa9ead}.footer-socials a{background:#30263b;color:#d0c5ff}.footer-bottom{border-color:#39303e;color:#aa9ead}
+.footer-email{color:#ddd2df}.footer-email:hover{color:#ffbac5}
