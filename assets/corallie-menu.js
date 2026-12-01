@@ -38,7 +38,7 @@ if (promotionsGrid && promotionsStatus) {
 
   if (activeCard) {
     promotionsGrid.prepend(activeCard);
-    promotionsStatus.textContent = "La promo de hoy está destacada para que la encuentres rápido.";
+    promotionsStatus.textContent = "Todo listo para hoy. ¡disfruta de la promoción!";
   } else {
     promotionsStatus.textContent = "Hoy no hay promo; las promociones regresan el lunes.";
   }
