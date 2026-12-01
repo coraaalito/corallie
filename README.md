@@ -1,6 +1,6 @@
 # Corallie Bubble Tea
 
-Sitio estático del menú digital de Corallie. `index.html` presenta el diseño elegido; `design-preview-dark.html` conserva su variante oscura.
+Sitio estático del menú digital de Corallie. La página `index.html` incluye las vistas Light y Dark, con cambio de tema desde el navbar.
 
 ## Publicar en GitHub Pages
 
