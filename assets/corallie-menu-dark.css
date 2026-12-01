@@ -55,3 +55,4 @@ body{background:var(--paper);color:var(--ink)}
 .footer-email{color:#ddd2df}.footer-email:hover{color:#ffbac5}
 .promotions-heading>p{color:#b6aab9}.promotions-status{color:#b6aab9}.promotion-card{background:#211b28;border-color:#3b3242}.promotion-card:not(.is-today){background:#211b28}.promotion-card h3{color:#f8f0f7}.promotion-card p{color:#b6aab9}.promotion-card.is-today{background:linear-gradient(145deg,#392535,#302743);border-color:#f293c9;box-shadow:0 15px 35px #09060d66}.promotion-today{background:#f293c9;color:#281c2b}.top-links .promotions-nav{color:#f8f0f7}.top-links .promotions-nav:hover{background:#382d44;color:#e5d9ff}
 .topbar .top-links>a:hover{background:#382d44;color:#e5d9ff}
+@media(max-width:600px){.topbar .top-links{background:transparent;border-color:transparent}.topbar .top-links>a{background:#241e2a;border-color:#51475a;color:#f8f0f7}.topbar .top-links>a:hover{background:#382d44;color:#e5d9ff}}
