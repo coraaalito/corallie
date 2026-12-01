@@ -21,31 +21,25 @@ function renderFilters(){filters.innerHTML=categories.map(category=>`<button cla
 function render(){const term=search.value.trim().toLocaleLowerCase("es");const visible=drinks.filter(drink=>{const categoryMatch=activeCategory==="Todo"||(activeCategory==="Favoritos"?favorites.has(drink.name):drink.category===activeCategory);return categoryMatch&&`${drink.name} ${drink.category} ${drink.description}`.toLocaleLowerCase("es").includes(term)});grid.innerHTML=visible.map((drink,index)=>`<article class="product-card" style="animation-delay:${index*35}ms"><div class="product-art" style="background:${drink.color}"><span class="art-tag">${drink.tag}</span>${cupSvg(drink.color)}</div><div class="card-content"><div class="card-topline"><h3>${drink.name}</h3><span class="price">$${drink.price}</span></div><p>${drink.description}</p></div></article>`).join("");note.textContent=`${visible.length} ${visible.length===1?"bebida":"bebidas"} para descubrir`;noResults.hidden=visible.length>0;grid.hidden=visible.length===0}
 filters.addEventListener("click",event=>{const button=event.target.closest("[data-category]");if(!button)return;activeCategory=button.dataset.category;renderFilters();render()});search.addEventListener("input",render);renderFilters();render();
 
-const dailyPromos = [
-  { day: "Lunes", name: "Iced Latte regular", description: "Tu iced latte regular por solo $50." },
-  { day: "Martes", name: "Extra tapioca gratis", description: "Agrégale una porción extra de tapioca sin costo." },
-  { day: "Miércoles", name: "Brown Sugar 2 × 1", description: "Pide un Brown Sugar y recibe dos." },
-  { day: "Jueves", name: "Bebidas 2 × 1", description: "Dos bebidas para compartir, al precio de una." },
-  { day: "Viernes", name: "Viernes de Boba & Play", description: "Actividades recreativas para compartir y pasarla bonito en Corallie." }
-];
-
-const promoDay = document.querySelector("#promo-day");
-if (promoDay) {
+const promotionsGrid = document.querySelector("#promotions-grid");
+const promotionsStatus = document.querySelector("#promotions-status");
+if (promotionsGrid && promotionsStatus) {
   const today = new Date().getDay();
-  const promo = today >= 1 && today <= 5 ? dailyPromos[today - 1] : null;
-  const name = document.querySelector("#promo-name");
-  const description = document.querySelector("#promo-description");
-  const label = document.querySelector("#promo-label");
+  const cards = [...promotionsGrid.querySelectorAll("[data-promo-day]")];
+  const activeCard = cards.find(card => Number(card.dataset.promoDay) === today);
 
-  if (promo) {
-    promoDay.textContent = `${promo.day} en Corallie`;
-    name.textContent = promo.name;
-    description.textContent = promo.description;
-    label.textContent = "PROMO DE HOY";
+  cards.forEach(card => {
+    const isToday = card === activeCard;
+    card.classList.toggle("is-today", isToday);
+    card.querySelector(".promotion-today").hidden = !isToday;
+    if (isToday) card.setAttribute("aria-current", "date");
+    else card.removeAttribute("aria-current");
+  });
+
+  if (activeCard) {
+    promotionsGrid.prepend(activeCard);
+    promotionsStatus.textContent = "La promo de hoy está destacada para que la encuentres rápido.";
   } else {
-    promoDay.textContent = "Las promos vuelven el lunes";
-    name.textContent = "Nos vemos pronto";
-    description.textContent = "Mientras tanto, ven por tu bebida favorita ♡";
-    label.textContent = "HOY TAMBIÉN HAY BOBA";
+    promotionsStatus.textContent = "Hoy no hay promo; las promociones regresan el lunes.";
   }
 }

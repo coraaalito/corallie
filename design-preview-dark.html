@@ -9,15 +9,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/corallie-menu.css?v=promos2-20261130">
-  <link rel="stylesheet" href="assets/corallie-menu-dark.css?v=promos2-20261130">
+  <link rel="stylesheet" href="assets/corallie-menu.css?v=promos4-20261130">
+  <link rel="stylesheet" href="assets/corallie-menu-dark.css?v=promos4-20261130">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="Corallie Bubble Tea, inicio">
       <img src="resources/4__Logo_Color-Hor__PNG-Sin fondo.png" alt="Corallie Bubble Tea">
     </a>
-    <nav class="top-links" aria-label="Secciones"><a href="#familia">Familia Corallie</a><a class="gallery-nav" href="#galeria">Galería de arte <span aria-hidden="true">↗</span></a></nav>
+    <nav class="top-links" aria-label="Secciones"><a class="menu-nav" href="#menu">Menú</a><a class="menu-nav" href="#familia">Familia Corallie</a><a class="promotions-nav" href="#promociones">Promociones</a><a class="gallery-nav" href="#galeria">Galería de arte <span aria-hidden="true">↗</span></a></nav>
     <a class="theme-switch" href="design-preview.html">Light <span aria-hidden="true">☼</span></a>
   </header>
   <div class="preview-banner">Menú y precios de muestra</div>
@@ -38,12 +38,6 @@
       </div>
     </section>
 
-    <section class="daily-promo" aria-labelledby="daily-promo-title">
-      <div class="promo-bubble" aria-hidden="true"></div>
-      <div class="promo-copy"><p class="eyebrow">Una sorpresa para cada día</p><h2 id="daily-promo-title">Promo de hoy</h2><p class="promo-day" id="promo-day" aria-live="polite">Cargando la promo del día…</p></div>
-      <div class="promo-card"><span class="promo-label" id="promo-label">PROMO CORALLIE</span><h3 id="promo-name"></h3><p id="promo-description"></p></div>
-    </section>
-
     <section class="menu-section" id="menu" aria-labelledby="menu-title">
       <div class="section-heading">
         <div><p class="eyebrow">Fresquito, cremosito, delicioso</p><h2 id="menu-title">¿Qué se te antoja?</h2></div>
@@ -56,6 +50,18 @@
       <div class="product-grid" id="product-grid"></div>
       <div class="no-results" id="no-results" hidden><span>☁</span><b>No encontramos esa burbujita</b><p>Prueba con otro nombre o categoría.</p></div>
       <p class="demo-note">Precios y bebidas de ejemplo para esta propuesta de diseño.</p>
+    </section>
+
+    <section class="promotions-section" id="promociones" aria-labelledby="promotions-title">
+      <div class="promotions-heading"><div><p class="eyebrow">De lunes a viernes hay algo rico</p><h2 id="promotions-title">Promociones</h2></div><p>Una razón extra para venir por tu bebida favorita. La promo de hoy está destacada.</p></div>
+      <p class="promotions-status" id="promotions-status" role="status" aria-live="polite">Cargando promociones…</p>
+      <div class="promotions-grid" id="promotions-grid">
+        <article class="promotion-card" data-promo-day="1"><span class="promotion-day">Lunes</span><span class="promotion-today" hidden>Hoy</span><h3>Iced Latte regular</h3><p>Por solo <strong>$50</strong>.</p></article>
+        <article class="promotion-card" data-promo-day="2"><span class="promotion-day">Martes</span><span class="promotion-today" hidden>Hoy</span><h3>Extra tapioca gratis</h3><p>Agrega una porción extra de tapioca a tu bebida.</p></article>
+        <article class="promotion-card" data-promo-day="3"><span class="promotion-day">Miércoles</span><span class="promotion-today" hidden>Hoy</span><h3>Brown Sugar 2 × 1</h3><p>Dos Brown Sugar para disfrutar y compartir.</p></article>
+        <article class="promotion-card" data-promo-day="4"><span class="promotion-day">Jueves</span><span class="promotion-today" hidden>Hoy</span><h3>Bebidas 2 × 1</h3><p>Dos bebidas para compartir, al precio de una.</p></article>
+        <article class="promotion-card" data-promo-day="5"><span class="promotion-day">Viernes</span><span class="promotion-today" hidden>Hoy</span><h3>Viernes de Boba &amp; Play</h3><p>Actividades recreativas para compartir en Corallie.</p></article>
+      </div>
     </section>
 
     <section class="family-section" id="familia" aria-labelledby="family-title">
@@ -74,9 +80,9 @@
         <p>Pinturas hechas por ustedes y obras creadas especialmente para Corallie.</p>
       </div>
       <div class="gallery-wall">
-        <article class="gallery-piece piece-tall"><img class="gallery-photo" src="resources/gallery/anime.png" alt="Pintura enmarcada de una chica con cabello rosa y bubble tea" loading="lazy"><span class="piece-caption">@renata <b>♡</b></span></article>
+        <article class="gallery-piece piece-tall"><img class="gallery-photo" src="resources/gallery/anime.png" alt="Pintura enmarcada de una chica con cabello rosa y bubble tea" loading="lazy"><span class="piece-caption">Un sorbito hecho pintura  <b>♡</b></span></article>
         <article class="gallery-piece piece-small"><img class="gallery-photo" src="resources/gallery/patricio.jpeg" alt="Ilustración enmarcada de Patricio Estrella" loading="lazy"><span class="piece-caption">Dibujo hecho por nuestros clientes<b class="bubble-mark" aria-hidden="true"></b></span></article>
-        <article class="gallery-piece piece-small piece-offset"><img class="gallery-photo" src="resources/gallery/sherk.jpeg" alt="Pintura enmarcada de Shrek y Burro al atardecer" loading="lazy"><span class="piece-caption">Un ogro con mucho estilo Corallie <b class="bubble-mark" aria-hidden="true"></b></span></article>
+        <article class="gallery-piece piece-small piece-offset"><img class="gallery-photo" src="resources/gallery/sherk.jpeg" alt="Pintura enmarcada de Shrek y Burro al atardecer" loading="lazy"><span class="piece-caption">Nuestra esencia representada ♡ <b class="bubble-mark" aria-hidden="true"></b></span></article>
       </div>
       <p class="gallery-note">Obras hechas con cariño y enmarcadas para Corallie ♡</p>
     </section>
@@ -105,6 +111,6 @@
     </div>
     <div class="footer-bottom"><span>Corallie Bubble Tea</span><span>Con mucho amor y tapioca ♡</span></div>
   </footer>
-  <script src="assets/corallie-menu.js?v=promos2-20261130"></script>
+  <script src="assets/corallie-menu.js?v=promos4-20261130"></script>
 </body>
 </html>

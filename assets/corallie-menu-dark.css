@@ -51,5 +51,7 @@ body{background:var(--paper);color:var(--ink)}
 .family-quote span{color:#f8f0f7}.family-quote cite{color:#b6aab9}
 .family-portrait{border-color:#30283a;box-shadow:0 7px 20px #0e0a144d}
 @media(max-width:600px){.theme-switch{font-size:11px;padding:8px 11px}}
-.daily-promo{background:linear-gradient(115deg,#302331,#2a2438)}.promo-day{color:#bcb0c0}.promo-card{background:#211b28;box-shadow:0 10px 30px #09060d55}.promo-label{background:#4b334d;color:#ffb7d8}.promo-card h3{color:#f8f0f7}.promo-card p{color:#b6aab9}.promo-bubble{border-color:#ffffff15;box-shadow:0 0 0 18px #ffffff08,0 0 0 37px #ffffff05}.footer{background:#1e1925;color:#ddd2df}.footer-brand p+p{color:#aa9ead}.footer-socials a{background:#30263b;color:#d0c5ff}.footer-bottom{border-color:#39303e;color:#aa9ead}
+.footer{background:#1e1925;color:#ddd2df}.footer-brand p+p{color:#aa9ead}.footer-socials a{background:#30263b;color:#d0c5ff}.footer-bottom{border-color:#39303e;color:#aa9ead}
 .footer-email{color:#ddd2df}.footer-email:hover{color:#ffbac5}
+.promotions-heading>p{color:#b6aab9}.promotions-status{color:#b6aab9}.promotion-card{background:#211b28;border-color:#3b3242}.promotion-card:not(.is-today){background:#211b28}.promotion-card h3{color:#f8f0f7}.promotion-card p{color:#b6aab9}.promotion-card.is-today{background:linear-gradient(145deg,#392535,#302743);border-color:#f293c9;box-shadow:0 15px 35px #09060d66}.promotion-today{background:#f293c9;color:#281c2b}.top-links .promotions-nav{color:#f8f0f7}.top-links .promotions-nav:hover{background:#382d44;color:#e5d9ff}
+.topbar .top-links>a:hover{background:#382d44;color:#e5d9ff}
